@@ -3,4 +3,4 @@ The wiki is a place to find the useful things that people have shared a little b
 
 * [Preprocessing](https://github.com/canlab/CanlabScripts/wiki/Preprocessing)
 * [Analysis](https://github.com/canlab/CanlabScripts/wiki/Analysis)
-*[Environment](https://github.com/canlab/CanlabScripts/wiki/Environment)
+* [Environment](https://github.com/canlab/CanlabScripts/wiki/Environment)
